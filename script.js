@@ -48,6 +48,7 @@ if (typeof lightbox.showModal === "function") {
       lightboxTrigger = link;
       lightboxImage.alt = link.querySelector("img").alt;
       lightboxImage.src = link.href;
+      link.focus({ preventScroll: true });
       lightbox.showModal();
     });
   });
@@ -57,8 +58,11 @@ if (typeof lightbox.showModal === "function") {
   });
 
   lightbox.addEventListener("close", () => {
+    if (lightbox.open) return;
+
     lightboxImage.removeAttribute("src");
-    lightboxTrigger?.focus();
+    if (document.activeElement === document.body) lightboxTrigger?.focus();
+    lightboxTrigger = null;
   });
 }
 
