@@ -1,12 +1,7 @@
 # Nitesh Sharma — Personal Portfolio
 
-A personal portfolio website for Nitesh Sharma, a Computer Science student interested in data, technology, and building useful things.
+A single-page portfolio for Nitesh Sharma, a full-stack developer and Computer Science student. It includes selected projects, experience, skills, credentials, and writing.
 
-The site is designed to feel like a personal notebook and workbench rather than a traditional resume. It presents Nitesh's background, interests, projects, skills, education, credentials, and short-form thoughts.
+Open `index.html` in a browser to preview it. The site uses static HTML and CSS, with JavaScript for the mobile menu and image viewer. Projects and writing can be opened with or without JavaScript.
 
-## Sections
-
-- **Me** — Introduction, current interests, personal background, and a collapsed inline Thoughts section.
-- **Work** — Projects, technologies, skills, education, and credentials.
-
-The portfolio uses a warm, editorial visual style with responsive layouts, expandable project and thought details, and simple navigation between the main sections.
+Update the portfolio content in `index.html`, styles in `styles.css`, and the résumé in `nitesh-details/Nitesh_Sharma_Resume.pdf`.
